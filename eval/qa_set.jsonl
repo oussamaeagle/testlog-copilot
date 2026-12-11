@@ -1,0 +1,140 @@
+{"qid": "q001", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 1941491 ?", "gold": "Toolbars and Customization"}
+{"qid": "q002", "type": "fact", "scoring": "contains", "question": "Which component is bug 1725107 filed in?", "gold": "Session Restore"}
+{"qid": "q003", "type": "fact", "scoring": "contains", "question": "Dans quel composant a été classé le bug 1981507 ?", "gold": "Tabbed Browser"}
+{"qid": "q004", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 2051493 ?", "gold": "Bookmarks & History"}
+{"qid": "q005", "type": "fact", "scoring": "contains", "question": "Which component is bug 1674199 filed in?", "gold": "Toolbars and Customization"}
+{"qid": "q006", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 1689437 ?", "gold": "Bookmarks & History"}
+{"qid": "q007", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 2073893 ?", "gold": "Toolbars and Customization"}
+{"qid": "q008", "type": "fact", "scoring": "contains", "question": "Which component is bug 2033100 filed in?", "gold": "Address Bar"}
+{"qid": "q009", "type": "fact", "scoring": "contains", "question": "Which component is bug 1701987 filed in?", "gold": "Bookmarks & History"}
+{"qid": "q010", "type": "fact", "scoring": "contains", "question": "Which component is bug 1972897 filed in?", "gold": "Tabbed Browser"}
+{"qid": "q011", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 2040532 ?", "gold": "Address Bar"}
+{"qid": "q012", "type": "fact", "scoring": "contains", "question": "Which component is bug 1677112 filed in?", "gold": "Bookmarks & History"}
+{"qid": "q013", "type": "fact", "scoring": "contains", "question": "Which component is bug 2021681 filed in?", "gold": "Tabbed Browser"}
+{"qid": "q014", "type": "fact", "scoring": "contains", "question": "Dans quel composant a été classé le bug 1763910 ?", "gold": "Toolbars and Customization"}
+{"qid": "q015", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 1665942 ?", "gold": "Session Restore"}
+{"qid": "q016", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 1698799 ?", "gold": "Toolbars and Customization"}
+{"qid": "q017", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 1998596 ?", "gold": "Toolbars and Customization"}
+{"qid": "q018", "type": "fact", "scoring": "contains", "question": "Which component is bug 1991082 filed in?", "gold": "Tabbed Browser"}
+{"qid": "q019", "type": "fact", "scoring": "contains", "question": "Quel est le composant du bug 1684524 ?", "gold": "Downloads Panel"}
+{"qid": "q020", "type": "fact", "scoring": "contains", "question": "Dans quel composant a été classé le bug 1795312 ?", "gold": "Session Restore"}
+{"qid": "q021", "type": "fact", "scoring": "contains", "question": "Quelle est la sévérité du bug 1991410 ?", "gold": "N/A"}
+{"qid": "q022", "type": "fact", "scoring": "contains", "question": "What is the severity of bug 1721816?", "gold": "N/A"}
+{"qid": "q023", "type": "fact", "scoring": "contains", "question": "Quelle est la sévérité du bug 2033861 ?", "gold": "S3"}
+{"qid": "q024", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 1707190 ?", "gold": "S3"}
+{"qid": "q025", "type": "fact", "scoring": "contains", "question": "What is the severity of bug 2039618?", "gold": "S4"}
+{"qid": "q026", "type": "fact", "scoring": "contains", "question": "What is the severity of bug 1909211?", "gold": "S4"}
+{"qid": "q027", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 2038139 ?", "gold": "S2"}
+{"qid": "q028", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 2073165 ?", "gold": "N/A"}
+{"qid": "q029", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 2055134 ?", "gold": "S4"}
+{"qid": "q030", "type": "fact", "scoring": "contains", "question": "What is the severity of bug 1742754?", "gold": "N/A"}
+{"qid": "q031", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 1703003 ?", "gold": "N/A"}
+{"qid": "q032", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 2040444 ?", "gold": "S3"}
+{"qid": "q033", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 2050160 ?", "gold": "S3"}
+{"qid": "q034", "type": "fact", "scoring": "contains", "question": "Quelle est la sévérité du bug 1747609 ?", "gold": "N/A"}
+{"qid": "q035", "type": "fact", "scoring": "contains", "question": "Quelle est la sévérité du bug 1974552 ?", "gold": "N/A"}
+{"qid": "q036", "type": "fact", "scoring": "contains", "question": "What is the severity of bug 1702254?", "gold": "N/A"}
+{"qid": "q037", "type": "fact", "scoring": "contains", "question": "Quelle est la sévérité du bug 2035512 ?", "gold": "S3"}
+{"qid": "q038", "type": "fact", "scoring": "contains", "question": "Quelle est la sévérité du bug 2059029 ?", "gold": "S4"}
+{"qid": "q039", "type": "fact", "scoring": "contains", "question": "What is the severity of bug 1680216?", "gold": "S4"}
+{"qid": "q040", "type": "fact", "scoring": "contains", "question": "Quel niveau de gravité a le bug 2038349 ?", "gold": "S4"}
+{"qid": "q041", "type": "aggregate", "scoring": "number", "question": "How many bugs are in Address Bar?", "gold": "250"}
+{"qid": "q042", "type": "aggregate", "scoring": "number", "question": "Nombre de rapports pour Bookmarks & History ?", "gold": "247"}
+{"qid": "q043", "type": "aggregate", "scoring": "number", "question": "Nombre de rapports pour Downloads Panel ?", "gold": "153"}
+{"qid": "q044", "type": "aggregate", "scoring": "number", "question": "How many bugs are in Session Restore?", "gold": "212"}
+{"qid": "q045", "type": "aggregate", "scoring": "number", "question": "Nombre de rapports pour Settings UI ?", "gold": "250"}
+{"qid": "q046", "type": "aggregate", "scoring": "number", "question": "Nombre de rapports pour Sidebar ?", "gold": "250"}
+{"qid": "q047", "type": "aggregate", "scoring": "number", "question": "How many bugs are in Tabbed Browser?", "gold": "250"}
+{"qid": "q048", "type": "aggregate", "scoring": "number", "question": "Combien de bugs dans le composant Toolbars and Customization ?", "gold": "225"}
+{"qid": "q049", "type": "aggregate", "scoring": "number", "question": "How many S4 bugs in Bookmarks & History?", "gold": "80"}
+{"qid": "q050", "type": "aggregate", "scoring": "number", "question": "Combien de bugs S3 dans le composant Downloads Panel ?", "gold": "74"}
+{"qid": "q051", "type": "aggregate", "scoring": "number", "question": "Combien de bugs S3 dans le composant Toolbars and Customization ?", "gold": "80"}
+{"qid": "q052", "type": "aggregate", "scoring": "number", "question": "How many S4 bugs in Bookmarks & History?", "gold": "80"}
+{"qid": "q053", "type": "aggregate", "scoring": "number", "question": "How many S4 bugs in Sidebar?", "gold": "65"}
+{"qid": "q054", "type": "aggregate", "scoring": "number", "question": "How many S4 bugs in Toolbars and Customization?", "gold": "59"}
+{"qid": "q055", "type": "aggregate", "scoring": "number", "question": "How many S2 bugs in Bookmarks & History?", "gold": "10"}
+{"qid": "q056", "type": "aggregate", "scoring": "number", "question": "Combien de bugs S4 dans le composant Toolbars and Customization ?", "gold": "59"}
+{"qid": "q057", "type": "aggregate", "scoring": "number", "question": "How many S4 bugs in Address Bar?", "gold": "88"}
+{"qid": "q058", "type": "aggregate", "scoring": "number", "question": "How many S3 bugs in Toolbars and Customization?", "gold": "80"}
+{"qid": "q059", "type": "aggregate", "scoring": "number", "question": "How many bugs were opened in 2021?", "gold": "241"}
+{"qid": "q060", "type": "aggregate", "scoring": "number", "question": "Combien de bugs ont été créés en 2022 ?", "gold": "136"}
+{"qid": "q061", "type": "aggregate", "scoring": "number", "question": "How many bugs were opened in 2023?", "gold": "92"}
+{"qid": "q062", "type": "aggregate", "scoring": "number", "question": "How many bugs were opened in 2024?", "gold": "45"}
+{"qid": "q063", "type": "aggregate", "scoring": "number", "question": "Combien de bugs ont été créés en 2025 ?", "gold": "280"}
+{"qid": "q064", "type": "aggregate", "scoring": "number", "question": "Combien de bugs ont été créés en 2026 ?", "gold": "899"}
+{"qid": "q065", "type": "aggregate", "scoring": "number", "question": "Combien de bugs Toolbars and Customization ont été ouverts en 2022 ?", "gold": "31"}
+{"qid": "q066", "type": "aggregate", "scoring": "number", "question": "Combien de bugs Settings UI ont été ouverts en 2023 ?", "gold": "0"}
+{"qid": "q067", "type": "aggregate", "scoring": "number", "question": "Nombre de bugs du composant Tabbed Browser en 2025 ?", "gold": "104"}
+{"qid": "q068", "type": "aggregate", "scoring": "number", "question": "Nombre de bugs du composant Bookmarks & History en 2023 ?", "gold": "35"}
+{"qid": "q069", "type": "aggregate", "scoring": "number", "question": "Nombre de bugs du composant Tabbed Browser en 2026 ?", "gold": "146"}
+{"qid": "q070", "type": "aggregate", "scoring": "number", "question": "Nombre de bugs du composant Downloads Panel en 2025 ?", "gold": "5"}
+{"qid": "q071", "type": "aggregate", "scoring": "number", "question": "Nombre de bugs du composant Tabbed Browser en 2024 ?", "gold": "0"}
+{"qid": "q072", "type": "aggregate", "scoring": "number", "question": "Combien de bugs Session Restore ont été ouverts en 2023 ?", "gold": "22"}
+{"qid": "q073", "type": "aggregate", "scoring": "first_component", "question": "Quel composant a le plus de bugs en 2022 ?", "gold": "Downloads Panel"}
+{"qid": "q074", "type": "aggregate", "scoring": "first_component", "question": "Quel composant a le plus de bugs en 2023 ?", "gold": "Bookmarks & History"}
+{"qid": "q075", "type": "aggregate", "scoring": "first_component", "question": "Quel composant a le plus de bugs en 2024 ?", "gold": "Bookmarks & History"}
+{"qid": "q076", "type": "aggregate", "scoring": "first_component", "question": "Quel composant a le plus de bugs en 2025 ?", "gold": "Tabbed Browser"}
+{"qid": "q077", "type": "aggregate", "scoring": "first_component", "question": "Quel composant a le plus de bugs en 2026 ?", "gold": "Address Bar"}
+{"qid": "q078", "type": "aggregate", "scoring": "first_component", "question": "Which component has the most S2 bugs?", "gold": "Session Restore"}
+{"qid": "q079", "type": "aggregate", "scoring": "first_component", "question": "Quel composant a le plus de bugs S3 ?", "gold": "Sidebar"}
+{"qid": "q080", "type": "aggregate", "scoring": "first_component", "question": "Which component has the most S4 bugs?", "gold": "Address Bar"}
+{"qid": "q081", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: not re-open the most it most recent", "gold": "1844791"}
+{"qid": "q082", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: part of download animation is missing off", "gold": "1612104"}
+{"qid": "q083", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: of interactions in the interactions viewer", "gold": "1722539"}
+{"qid": "q084", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : first 12 favicons in the menu missing on long scroll ?", "gold": "1991410"}
+{"qid": "q085", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : browser/components/places/tests/browser/browser_forgetthissite.js | single tracking bug. Est-ce un bug connu ?", "gold": "2032977"}
+{"qid": "q086", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: sidebar on hover ui breaks multiple tabs are over the pinned", "gold": "1973485"}
+{"qid": "q087", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : tv browser/components/preferences/tests/browser_sub_pane_navigation_selection.js | this test exceeded the threshold. should be or up. that's use requestlongertimeout(n), only as last resort. t ?", "gold": "2045173"}
+{"qid": "q088", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: page not found when clicking learn from certificates card", "gold": "2038602"}
+{"qid": "q089", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: tv browser/components/customizableui/test/browser_vertical_tabs_customize_navbar.js | alltabs-button is position got 13", "gold": "1935792"}
+{"qid": "q090", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: modifysessionstorage in browser/components/sessionstore/test/head.js is broken with fission", "gold": "1713098"}
+{"qid": "q091", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : [regression] in cannot open (ctrl-h) when disabled in the. Est-ce un bug connu ?", "gold": "2056857"}
+{"qid": "q092", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : open link should consistent in sidebar. Est-ce un bug connu ?", "gold": "2084201"}
+{"qid": "q093", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : split view container misaligned when the down. Est-ce un bug connu ?", "gold": "2026649"}
+{"qid": "q094", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : new sidebar: #sidebar-splitter has semantics ?", "gold": "2046678"}
+{"qid": "q095", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: all disappear if you tools from and enable it", "gold": "2052330"}
+{"qid": "q096", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : text cut by invisible on ?", "gold": "2054344"}
+{"qid": "q097", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : 2] browser/components/tabbrowser/test/browser/dragdrop/browser_stale_drag_session.js | tracking bug ?", "gold": "2062496"}
+{"qid": "q098", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : enable use of 2h2020. Est-ce un bug connu ?", "gold": "1675551"}
+{"qid": "q099", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : browser/base/content/test/about/browser_bug633691.js | uncaught exception test bound testtrue at chrome://mochitests/content/browser/browser/base/content/test/about/browser_bug633691.js:63 - typeerror:. Est-ce un bug connu ?", "gold": "2007627"}
+{"qid": "q100", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: index for accel+down engine can get out", "gold": "2087572"}
+{"qid": "q101", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : [nova] around accessed web and full screen. Est-ce un bug connu ?", "gold": "2067372"}
+{"qid": "q102", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: perma browser/components/urlbar/tests/browser-results/browser_result_menu.js | single", "gold": "2090808"}
+{"qid": "q103", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : out when nova is enabled. Est-ce un bug connu ?", "gold": "2055033"}
+{"qid": "q104", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: button clipped for non-pinned vertical tab in collapsed", "gold": "2069869"}
+{"qid": "q105", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: securirty privacy settings linkbox goes to the wrong", "gold": "2037992"}
+{"qid": "q106", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : not be visible before the session potential pinned tabs) has been ?", "gold": "1980611"}
+{"qid": "q107", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: tab widths expand dragging dropping a tab bar", "gold": "1982214"}
+{"qid": "q108", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : occasionally huge gap in ?", "gold": "1982570"}
+{"qid": "q109", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: high frequency | single tracking", "gold": "1981199"}
+{"qid": "q110", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : maintain mode for current and to about:config ?", "gold": "1703254"}
+{"qid": "q111", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : redesign: doh error change dns should dns over. Est-ce un bug connu ?", "gold": "2015152"}
+{"qid": "q112", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : protection is for private. Est-ce un bug connu ?", "gold": "2049331"}
+{"qid": "q113", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : dragging multiselected tabs is ?", "gold": "1982933"}
+{"qid": "q114", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : high frequency | be -. Est-ce un bug connu ?", "gold": "1679194"}
+{"qid": "q115", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : overhaul downloadsindicatordatactor it resets its state (on its own) downloads in the have been removed ?", "gold": "1749784"}
+{"qid": "q116", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: properties/edit doesn't show for anymore", "gold": "1682488"}
+{"qid": "q117", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : test-unexpected-fail | browser/components/sessionstore/test/browser_newtab_usertypedvalue.js | timed out when merges on ?", "gold": "1761618"}
+{"qid": "q118", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : searching for 1 row not the results ?", "gold": "2002276"}
+{"qid": "q119", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : closing tab while another private it is restored ?", "gold": "1732366"}
+{"qid": "q120", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: with toolbar: only show on new tab, a cause the viewport-height to (and jank) all background tabs**", "gold": "1705215"}
+{"qid": "q121", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: empty sidebar name is opening", "gold": "1964361"}
+{"qid": "q122", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : setting string behavior_reject_tracker slightly. Est-ce un bug connu ?", "gold": "2043029"}
+{"qid": "q123", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: tab disabled menu only on tab flashes link with", "gold": "1675147"}
+{"qid": "q124", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : folder icons late the folder. Est-ce un bug connu ?", "gold": "1702999"}
+{"qid": "q125", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: searching page in the history", "gold": "1606731"}
+{"qid": "q126", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: update-application-auto should have not in settings", "gold": "2038729"}
+{"qid": "q127", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: string length is too panel and download speed almost truncated e.g. and potentially locales)", "gold": "1725837"}
+{"qid": "q128", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : intermittent browser/components/urlbar/tests/browser/browser_suppressfocusborder.js | single. Est-ce un bug connu ?", "gold": "2033187"}
+{"qid": "q129", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : intermittent browser/components/places/tests/browser/browser_bookmark_change_location.js | test ?", "gold": "1702806"}
+{"qid": "q130", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: tab group can created by moving a tab itself", "gold": "1972512"}
+{"qid": "q131", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : unified blends with the bar when using light theme. Est-ce un bug connu ?", "gold": "2045988"}
+{"qid": "q132", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: after re-open the same single of the virtual they previously occupied.", "gold": "1642310"}
+{"qid": "q133", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: update the text on windows", "gold": "1685387"}
+{"qid": "q134", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : | test_menu_close_items_with_vertical_tabs tab names tab - got 2 tabs, expected close ?", "gold": "2090437"}
+{"qid": "q135", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : checkbox is with theme inside customize. Est-ce un bug connu ?", "gold": "1761238"}
+{"qid": "q136", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: unified search via alt+down", "gold": "2045993"}
+{"qid": "q137", "type": "retrieval", "scoring": "first_bug", "question": "Find the bug report about: forgets that began as new windows", "gold": "1975807"}
+{"qid": "q138", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : favicon tabs not sometimes shown ?", "gold": "1724157"}
+{"qid": "q139", "type": "retrieval", "scoring": "first_bug", "question": "Je rencontre ce problème : convert sessionstorefunctions.jsm to sys.mjs module. Est-ce un bug connu ?", "gold": "1804512"}
+{"qid": "q140", "type": "retrieval", "scoring": "first_bug", "question": "Y a-t-il un rapport sur : smart tab checkbox is ?", "gold": "1968030"}

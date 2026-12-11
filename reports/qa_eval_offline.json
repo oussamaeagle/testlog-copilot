@@ -1,0 +1,1424 @@
+{
+  "summary": {
+    "mode": "offline",
+    "n_questions": 140,
+    "accuracy": 0.9286,
+    "by_type": {
+      "fact": {
+        "n": 40,
+        "accuracy": 1.0
+      },
+      "aggregate": {
+        "n": 40,
+        "accuracy": 1.0
+      },
+      "retrieval": {
+        "n": 60,
+        "accuracy": 0.8333
+      }
+    },
+    "retrieval_hit_at_5": 0.9167
+  },
+  "details": [
+    {
+      "qid": "q001",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 1941491 ?",
+      "gold": "Toolbars and Customization",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1941491] component : **Toolbars and Customization**"
+    },
+    {
+      "qid": "q002",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 1725107 filed in?",
+      "gold": "Session Restore",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1725107] component : **Session Restore**"
+    },
+    {
+      "qid": "q003",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Dans quel composant a été classé le bug 1981507 ?",
+      "gold": "Tabbed Browser",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1981507] component : **Tabbed Browser**"
+    },
+    {
+      "qid": "q004",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 2051493 ?",
+      "gold": "Bookmarks & History",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2051493] component : **Bookmarks & History**"
+    },
+    {
+      "qid": "q005",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 1674199 filed in?",
+      "gold": "Toolbars and Customization",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1674199] component : **Toolbars and Customization**"
+    },
+    {
+      "qid": "q006",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 1689437 ?",
+      "gold": "Bookmarks & History",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1689437] component : **Bookmarks & History**"
+    },
+    {
+      "qid": "q007",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 2073893 ?",
+      "gold": "Toolbars and Customization",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2073893] component : **Toolbars and Customization**"
+    },
+    {
+      "qid": "q008",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 2033100 filed in?",
+      "gold": "Address Bar",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2033100] component : **Address Bar**"
+    },
+    {
+      "qid": "q009",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 1701987 filed in?",
+      "gold": "Bookmarks & History",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1701987] component : **Bookmarks & History**"
+    },
+    {
+      "qid": "q010",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 1972897 filed in?",
+      "gold": "Tabbed Browser",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1972897] component : **Tabbed Browser**"
+    },
+    {
+      "qid": "q011",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 2040532 ?",
+      "gold": "Address Bar",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2040532] component : **Address Bar**"
+    },
+    {
+      "qid": "q012",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 1677112 filed in?",
+      "gold": "Bookmarks & History",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1677112] component : **Bookmarks & History**"
+    },
+    {
+      "qid": "q013",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 2021681 filed in?",
+      "gold": "Tabbed Browser",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2021681] component : **Tabbed Browser**"
+    },
+    {
+      "qid": "q014",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Dans quel composant a été classé le bug 1763910 ?",
+      "gold": "Toolbars and Customization",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1763910] component : **Toolbars and Customization**"
+    },
+    {
+      "qid": "q015",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 1665942 ?",
+      "gold": "Session Restore",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1665942] component : **Session Restore**"
+    },
+    {
+      "qid": "q016",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 1698799 ?",
+      "gold": "Toolbars and Customization",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1698799] component : **Toolbars and Customization**"
+    },
+    {
+      "qid": "q017",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 1998596 ?",
+      "gold": "Toolbars and Customization",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1998596] component : **Toolbars and Customization**"
+    },
+    {
+      "qid": "q018",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Which component is bug 1991082 filed in?",
+      "gold": "Tabbed Browser",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1991082] component : **Tabbed Browser**"
+    },
+    {
+      "qid": "q019",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel est le composant du bug 1684524 ?",
+      "gold": "Downloads Panel",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1684524] component : **Downloads Panel**"
+    },
+    {
+      "qid": "q020",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Dans quel composant a été classé le bug 1795312 ?",
+      "gold": "Session Restore",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1795312] component : **Session Restore**"
+    },
+    {
+      "qid": "q021",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quelle est la sévérité du bug 1991410 ?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1991410] severity : **N/A**"
+    },
+    {
+      "qid": "q022",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "What is the severity of bug 1721816?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1721816] severity : **N/A**"
+    },
+    {
+      "qid": "q023",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quelle est la sévérité du bug 2033861 ?",
+      "gold": "S3",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2033861] severity : **S3**"
+    },
+    {
+      "qid": "q024",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 1707190 ?",
+      "gold": "S3",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1707190] severity : **S3**"
+    },
+    {
+      "qid": "q025",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "What is the severity of bug 2039618?",
+      "gold": "S4",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2039618] severity : **S4**"
+    },
+    {
+      "qid": "q026",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "What is the severity of bug 1909211?",
+      "gold": "S4",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1909211] severity : **S4**"
+    },
+    {
+      "qid": "q027",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 2038139 ?",
+      "gold": "S2",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2038139] severity : **S2**"
+    },
+    {
+      "qid": "q028",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 2073165 ?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2073165] severity : **N/A**"
+    },
+    {
+      "qid": "q029",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 2055134 ?",
+      "gold": "S4",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2055134] severity : **S4**"
+    },
+    {
+      "qid": "q030",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "What is the severity of bug 1742754?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1742754] severity : **N/A**"
+    },
+    {
+      "qid": "q031",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 1703003 ?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1703003] severity : **N/A**"
+    },
+    {
+      "qid": "q032",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 2040444 ?",
+      "gold": "S3",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2040444] severity : **S3**"
+    },
+    {
+      "qid": "q033",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 2050160 ?",
+      "gold": "S3",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2050160] severity : **S3**"
+    },
+    {
+      "qid": "q034",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quelle est la sévérité du bug 1747609 ?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1747609] severity : **N/A**"
+    },
+    {
+      "qid": "q035",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quelle est la sévérité du bug 1974552 ?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1974552] severity : **N/A**"
+    },
+    {
+      "qid": "q036",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "What is the severity of bug 1702254?",
+      "gold": "N/A",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1702254] severity : **N/A**"
+    },
+    {
+      "qid": "q037",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quelle est la sévérité du bug 2035512 ?",
+      "gold": "S3",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2035512] severity : **S3**"
+    },
+    {
+      "qid": "q038",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quelle est la sévérité du bug 2059029 ?",
+      "gold": "S4",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2059029] severity : **S4**"
+    },
+    {
+      "qid": "q039",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "What is the severity of bug 1680216?",
+      "gold": "S4",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 1680216] severity : **S4**"
+    },
+    {
+      "qid": "q040",
+      "type": "fact",
+      "scoring": "contains",
+      "question": "Quel niveau de gravité a le bug 2038349 ?",
+      "gold": "S4",
+      "correct": true,
+      "route": "sql",
+      "answer": "[bug 2038349] severity : **S4**"
+    },
+    {
+      "qid": "q041",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many bugs are in Address Bar?",
+      "gold": "250",
+      "correct": true,
+      "route": "sql",
+      "answer": "**250**"
+    },
+    {
+      "qid": "q042",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de rapports pour Bookmarks & History ?",
+      "gold": "247",
+      "correct": true,
+      "route": "sql",
+      "answer": "**247**"
+    },
+    {
+      "qid": "q043",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de rapports pour Downloads Panel ?",
+      "gold": "153",
+      "correct": true,
+      "route": "sql",
+      "answer": "**153**"
+    },
+    {
+      "qid": "q044",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many bugs are in Session Restore?",
+      "gold": "212",
+      "correct": true,
+      "route": "sql",
+      "answer": "**212**"
+    },
+    {
+      "qid": "q045",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de rapports pour Settings UI ?",
+      "gold": "250",
+      "correct": true,
+      "route": "sql",
+      "answer": "**250**"
+    },
+    {
+      "qid": "q046",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de rapports pour Sidebar ?",
+      "gold": "250",
+      "correct": true,
+      "route": "sql",
+      "answer": "**250**"
+    },
+    {
+      "qid": "q047",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many bugs are in Tabbed Browser?",
+      "gold": "250",
+      "correct": true,
+      "route": "sql",
+      "answer": "**250**"
+    },
+    {
+      "qid": "q048",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs dans le composant Toolbars and Customization ?",
+      "gold": "225",
+      "correct": true,
+      "route": "sql",
+      "answer": "**225**"
+    },
+    {
+      "qid": "q049",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S4 bugs in Bookmarks & History?",
+      "gold": "80",
+      "correct": true,
+      "route": "sql",
+      "answer": "**80**"
+    },
+    {
+      "qid": "q050",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs S3 dans le composant Downloads Panel ?",
+      "gold": "74",
+      "correct": true,
+      "route": "sql",
+      "answer": "**74**"
+    },
+    {
+      "qid": "q051",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs S3 dans le composant Toolbars and Customization ?",
+      "gold": "80",
+      "correct": true,
+      "route": "sql",
+      "answer": "**80**"
+    },
+    {
+      "qid": "q052",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S4 bugs in Bookmarks & History?",
+      "gold": "80",
+      "correct": true,
+      "route": "sql",
+      "answer": "**80**"
+    },
+    {
+      "qid": "q053",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S4 bugs in Sidebar?",
+      "gold": "65",
+      "correct": true,
+      "route": "sql",
+      "answer": "**65**"
+    },
+    {
+      "qid": "q054",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S4 bugs in Toolbars and Customization?",
+      "gold": "59",
+      "correct": true,
+      "route": "sql",
+      "answer": "**59**"
+    },
+    {
+      "qid": "q055",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S2 bugs in Bookmarks & History?",
+      "gold": "10",
+      "correct": true,
+      "route": "sql",
+      "answer": "**10**"
+    },
+    {
+      "qid": "q056",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs S4 dans le composant Toolbars and Customization ?",
+      "gold": "59",
+      "correct": true,
+      "route": "sql",
+      "answer": "**59**"
+    },
+    {
+      "qid": "q057",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S4 bugs in Address Bar?",
+      "gold": "88",
+      "correct": true,
+      "route": "sql",
+      "answer": "**88**"
+    },
+    {
+      "qid": "q058",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many S3 bugs in Toolbars and Customization?",
+      "gold": "80",
+      "correct": true,
+      "route": "sql",
+      "answer": "**80**"
+    },
+    {
+      "qid": "q059",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many bugs were opened in 2021?",
+      "gold": "241",
+      "correct": true,
+      "route": "sql",
+      "answer": "**241**"
+    },
+    {
+      "qid": "q060",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs ont été créés en 2022 ?",
+      "gold": "136",
+      "correct": true,
+      "route": "sql",
+      "answer": "**136**"
+    },
+    {
+      "qid": "q061",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many bugs were opened in 2023?",
+      "gold": "92",
+      "correct": true,
+      "route": "sql",
+      "answer": "**92**"
+    },
+    {
+      "qid": "q062",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "How many bugs were opened in 2024?",
+      "gold": "45",
+      "correct": true,
+      "route": "sql",
+      "answer": "**45**"
+    },
+    {
+      "qid": "q063",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs ont été créés en 2025 ?",
+      "gold": "280",
+      "correct": true,
+      "route": "sql",
+      "answer": "**280**"
+    },
+    {
+      "qid": "q064",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs ont été créés en 2026 ?",
+      "gold": "899",
+      "correct": true,
+      "route": "sql",
+      "answer": "**899**"
+    },
+    {
+      "qid": "q065",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs Toolbars and Customization ont été ouverts en 2022 ?",
+      "gold": "31",
+      "correct": true,
+      "route": "sql",
+      "answer": "**31**"
+    },
+    {
+      "qid": "q066",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs Settings UI ont été ouverts en 2023 ?",
+      "gold": "0",
+      "correct": true,
+      "route": "sql",
+      "answer": "**0**"
+    },
+    {
+      "qid": "q067",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de bugs du composant Tabbed Browser en 2025 ?",
+      "gold": "104",
+      "correct": true,
+      "route": "sql",
+      "answer": "**104**"
+    },
+    {
+      "qid": "q068",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de bugs du composant Bookmarks & History en 2023 ?",
+      "gold": "35",
+      "correct": true,
+      "route": "sql",
+      "answer": "**35**"
+    },
+    {
+      "qid": "q069",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de bugs du composant Tabbed Browser en 2026 ?",
+      "gold": "146",
+      "correct": true,
+      "route": "sql",
+      "answer": "**146**"
+    },
+    {
+      "qid": "q070",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de bugs du composant Downloads Panel en 2025 ?",
+      "gold": "5",
+      "correct": true,
+      "route": "sql",
+      "answer": "**5**"
+    },
+    {
+      "qid": "q071",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Nombre de bugs du composant Tabbed Browser en 2024 ?",
+      "gold": "0",
+      "correct": true,
+      "route": "sql",
+      "answer": "**0**"
+    },
+    {
+      "qid": "q072",
+      "type": "aggregate",
+      "scoring": "number",
+      "question": "Combien de bugs Session Restore ont été ouverts en 2023 ?",
+      "gold": "22",
+      "correct": true,
+      "route": "sql",
+      "answer": "**22**"
+    },
+    {
+      "qid": "q073",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Quel composant a le plus de bugs en 2022 ?",
+      "gold": "Downloads Panel",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Downloads Panel            |  43 |\n| Bookmarks & History        |  34 |\n| Toolbars and Customization |  31 |\n| Session Restore            |  28 |"
+    },
+    {
+      "qid": "q074",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Quel composant a le plus de bugs en 2023 ?",
+      "gold": "Bookmarks & History",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Bookmarks & History        |  35 |\n| Toolbars and Customization |  24 |\n| Session Restore            |  22 |\n| Downloads Panel            |  11 |"
+    },
+    {
+      "qid": "q075",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Quel composant a le plus de bugs en 2024 ?",
+      "gold": "Bookmarks & History",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Bookmarks & History        |  21 |\n| Session Restore            |  12 |\n| Toolbars and Customization |  11 |\n| Downloads Panel            |   1 |"
+    },
+    {
+      "qid": "q076",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Quel composant a le plus de bugs en 2025 ?",
+      "gold": "Tabbed Browser",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Tabbed Browser             | 104 |\n| Sidebar                    |  70 |\n| Session Restore            |  38 |\n| Settings UI                |  29 |\n| Toolbars and Customization |  20 |\n| Bookmarks & History        |  14 |\n| Downloads Panel            |   5 |"
+    },
+    {
+      "qid": "q077",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Quel composant a le plus de bugs en 2026 ?",
+      "gold": "Address Bar",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Address Bar                | 250 |\n| Settings UI                | 221 |\n| Sidebar                    | 180 |\n| Tabbed Browser             | 146 |\n| Session Restore            |  38 |\n| Toolbars and Customization |  28 |\n| Bookmarks & History        |  25 |\n| Downloads Panel            |  11 |"
+    },
+    {
+      "qid": "q078",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Which component has the most S2 bugs?",
+      "gold": "Session Restore",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Session Restore            |  32 |\n| Downloads Panel            |  25 |\n| Address Bar                |  24 |\n| Tabbed Browser             |  20 |\n| Settings UI                |  19 |\n| Toolbars and Customization |  17 |\n| Sidebar                    |  13 |\n| Bookmarks & History        |  10 |"
+    },
+    {
+      "qid": "q079",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Quel composant a le plus de bugs S3 ?",
+      "gold": "Sidebar",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Sidebar                    | 127 |\n| Tabbed Browser             | 120 |\n| Settings UI                | 112 |\n| Bookmarks & History        |  93 |\n| Address Bar                |  83 |\n| Toolbars and Customization |  80 |\n| Downloads Panel            |  74 |\n| Session Restore            |  71 |"
+    },
+    {
+      "qid": "q080",
+      "type": "aggregate",
+      "scoring": "first_component",
+      "question": "Which component has the most S4 bugs?",
+      "gold": "Address Bar",
+      "correct": true,
+      "route": "sql",
+      "answer": "| component                  |   n |\n|:---------------------------|----:|\n| Address Bar                |  88 |\n| Bookmarks & History        |  80 |\n| Settings UI                |  67 |\n| Sidebar                    |  65 |\n| Tabbed Browser             |  61 |\n| Toolbars and Customization |  59 |\n| Session Restore            |  34 |\n| Downloads Panel            |  17 |"
+    },
+    {
+      "qid": "q081",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: not re-open the most it most recent",
+      "gold": "1844791",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2040394] clicking show in folder from a bookmark doesn't show it in the new bookmarks sidebar (Sidebar, S3, 2026-05-18)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug 1946647] Panic button: icons for \"Open a new clean Window\" and \"Delete Recent History\" are backwards (Toolbars and Customization, N/A, 2025-02-07)\n- [bug 2100613] Search->Firefox Suggest->Recent Searches doesn't control"
+    },
+    {
+      "qid": "q082",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: part of download animation is missing off",
+      "gold": "1612104",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1612104] Part of the download start animation is missing / cut off (Downloads Panel, S3, 2020-01-29)\n- [bug 2063751] Download button on toolbar has weird sideways movement as the download animation progresses/completes, at certain fractional desktop scale factors (e.g. 133%, 166%, 250%) (Downloads Panel, S3, 2026-08-14)\n- [bug 1970991] Closing a tab during audio playback results in a stuttering animation (Tabbed Browser, S3, 2025-06-07)\n- [bug 2086594] Non-perm"
+    },
+    {
+      "qid": "q083",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: of interactions in the interactions viewer",
+      "gold": "1722539",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1722539] Fix display of interactions in the interactions viewer (Bookmarks & History, N/A, 2021-07-27)\n- [bug 1639069] Add a context menu item in the Downloads Panel to \"Open in system viewer\" and \"Always open in system viewer\" (Downloads Panel, S3, 2020-05-19)\n- [bug 1653345] All main menu interactions show as `menubar-items` (Toolbars and Customization, N/A, 2020-07-16)\n- [bug 2054763] InteractionsParent trusts child-supplied URL, letting a compromised conten"
+    },
+    {
+      "qid": "q084",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : first 12 favicons in the menu missing on long scroll ?",
+      "gold": "1991410",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1991410] The first 12 favicons in the bookmarks menu are missing on folders long enough to scroll (Bookmarks & History, N/A, 2025-09-29)\n- [bug 2040089] `Show in Folder` context menu is missing for search bookmarks results on bookmarks sidebar (Sidebar, S3, 2026-05-16)\n- [bug 1700929] Can't open multiple bookmarks at once from the bookmarks sidebar using the context menu (Bookmarks & History, S2, 2021-03-25)\n- [bug 1723951] Icons for Bookmark Toolbar and Other "
+    },
+    {
+      "qid": "q085",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : browser/components/places/tests/browser/browser_forgetthissite.js | single tracking bug. Est-ce un bug connu ?",
+      "gold": "2032977",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2029541] Intermittent browser/components/places/tests/browser/browser_bookmark_context_menu_contents.js | single tracking bug (Bookmarks & History, S4, 2026-04-06)\n- [bug 1775671] Intermittent browser/components/customizableui/test/browser_947914_button_zoomReset.js | single tracking bug (Toolbars and Customization, N/A, 2022-06-22)\n- [bug 1775674] Intermittent browser/components/customizableui/test/browser_976792_insertNodeInWindow.js | single tracking bug (To"
+    },
+    {
+      "qid": "q086",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: sidebar on hover ui breaks multiple tabs are over the pinned",
+      "gold": "1973485",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1973485] Expand sidebar on hover UI breaks when multiple open tabs are dragged over the pinned area (Sidebar, S3, 2025-06-23)\n- [bug 1974778] Expand sidebar on hover UI breaks when multiple pinned tabs are dragged to the open tabs area (Sidebar, S3, 2025-06-30)\n- [bug 2001875] no longer possible to move multiple tabs (Tabbed Browser, S2, 2025-11-23)\n- [bug 1973964] Vertical Tabs: Pinned tabs are spaced apart much further when reordering with drag and drop (Tabb"
+    },
+    {
+      "qid": "q087",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : tv browser/components/preferences/tests/browser_sub_pane_navigation_selection.js | this test exceeded the threshold. should be or up. that's use requestlongertimeout(n), only as last resort. t ?",
+      "gold": "2045173",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2045173] Intermittent TV browser/components/preferences/tests/browser_sub_pane_navigation_selection.js | This test exceeded the timeout threshold. It should be rewritten or split up. If that's not possible, use requestLongerTimeout(N), but only as a last resort. T (Settings UI, S4, 2026-06-05)\n- [bug 2047757] Intermittent browser/components/preferences/tests/aiFeatures/browser_aiFeatures_smart_window_model_settings.js | This test exceeded the timeout threshold "
+    },
+    {
+      "qid": "q088",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: page not found when clicking learn from certificates card",
+      "gold": "2038602",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2038602] Page not found when clicking the \"Learn more\" link from the Certificates card (Settings UI, S3, 2026-05-11)\n- [bug 2026671] Learn more link is missing from DNS over HTTPS section (Settings UI, S3, 2026-03-26)\n- [bug 2040678] \"Heads up!\" Some sites may not work as expected\" card image is incorrect (Settings UI, N/A, 2026-05-19)\n- [bug 2037773] Page not found for 'Learn more' link from the 'Automatically send crash reports' checkbox (Settings UI, S2, 202"
+    },
+    {
+      "qid": "q089",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: tv browser/components/customizableui/test/browser_vertical_tabs_customize_navbar.js | alltabs-button is position got 13",
+      "gold": "1935792",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1935792] Intermittent TV browser/components/customizableui/test/browser_vertical_tabs_customize_navbar.js | alltabs-button is in its original default position - Got 1, expected 13 (Toolbars and Customization, S4, 2024-12-06)\n- [bug 1935835] Perma browser/components/customizableui/test/browser_vertical_tabs_customize_navbar.js | alltabs-button is in its original default position - Got 12, expected 13 when Gecko 135 merges to beta on 2025-01-06 (Toolbars and Cust"
+    },
+    {
+      "qid": "q090",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: modifysessionstorage in browser/components/sessionstore/test/head.js is broken with fission",
+      "gold": "1713098",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1713098] modifySessionStorage in browser/components/sessionstore/test/head.js is broken with Fission (Session Restore, S3, 2021-05-27)\n- [bug 1954300] Intermittent browser/components/sessionstore/test/browser_tab_groups_restore_closed_many_tabs.js | single tracking bug (Session Restore, S4, 2025-03-15)\n- [bug 1703556] Fix browser/components/sessionstore/test/browser_windowStateContainer.js for SHIP (Session Restore, N/A, 2021-04-07)\n- [bug 1715264] Fix test fai"
+    },
+    {
+      "qid": "q091",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : [regression] in cannot open (ctrl-h) when disabled in the. Est-ce un bug connu ?",
+      "gold": "2056857",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1838871] Ctrl-Shift-T no longer re-opens the last closed tab after restarting the browser (Session Restore, N/A, 2023-06-16)\n- [bug 2056857] [Regression] in 153.0: Cannot open History sidebar (ctrl-H) when \"Show Sidebar\" is disabled in the settings (Sidebar, S3, 2026-07-22)\n- [bug 1986214] Ctrl-tab previews get duplicate canvases while loading when the ctrl-tab panel is open (Tabbed Browser, N/A, 2025-08-31)\n- [bug 2010598] \"Reopen Closed Tab\" disabled when rig"
+    },
+    {
+      "qid": "q092",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : open link should consistent in sidebar. Est-ce un bug connu ?",
+      "gold": "2084201",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2084201] Open link behavior should be consistent in sidebar panels (Sidebar, S4, 2026-10-20)\n- [bug 1975807] Firefox forgets new tabs that began as new windows (Session Restore, S3, 2025-07-05)\n- [bug 1973318] History sidebar opens links in new tabs (Sidebar, S4, 2025-06-21)\n- [bug 1675143] New Tab Disabled - Bookmarks Menu Only on New Tab flashes when opening external links (Toolbars and Customization, S3, 2020-11-03)\n- [bug 1673363] Bookmarks Menu Only on New"
+    },
+    {
+      "qid": "q093",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : split view container misaligned when the down. Est-ce un bug connu ?",
+      "gold": "2026649",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2026649] Split view container and vertical tabs are misaligned when resizing the sidebar down (Sidebar, S4, 2026-03-26)\n- [bug 2071294] Vertical split view tabs have misaligned tab group border (Tabbed Browser, S3, 2026-09-11)\n- [bug 2058932] Veritical split view tabs are misaligned when the sidebar is collapsed and compact mode is active (Sidebar, S3, 2026-07-29)\n- [bug 2076850] Opening in mini window does not work with split view (Tabbed Browser, S2, 2026-09-"
+    },
+    {
+      "qid": "q094",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : new sidebar: #sidebar-splitter has semantics ?",
+      "gold": "2046678",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2046678] New sidebar: #sidebar-splitter is focusable but has no accessibility semantics (Sidebar, S3, 2026-06-11)\n- [bug 1989248] Bookmarks sidebar heading has wrong semantics (generic XUL element, rather than html:h4) (Sidebar, N/A, 2025-09-18)\n- [bug 2016966] When vertical tabs are set to \"Hide tabs and sidebar\", hiding the sidebar will still leave behind the splitter (Sidebar, S3, 2026-02-15)\n- [bug 2060441] [Nova] Gap between sidebar and sidebar panel in co"
+    },
+    {
+      "qid": "q095",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: all disappear if you tools from and enable it",
+      "gold": "2052330",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2052330] all sidebar tools disappear if you disable \"Open tools from sidebar\" and enable it again (Sidebar, S3, 2026-07-02)\n- [bug 1995511] Sidebar settings cog is now displayed alongside the tools in horizontal tabs instead of being anchored at the bottom (Sidebar, S4, 2025-10-21)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug 1634247] Separators in the Developer Tools menu are disp"
+    },
+    {
+      "qid": "q096",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : text cut by invisible on ?",
+      "gold": "2054344",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2054344] Placeholder text cut off by invisible clear button on <input type=\"search\"> (Address Bar, S3, 2026-07-12)\n- [bug 1799888] Add bookmark dialog from the Library History view is cut (Bookmarks & History, S3, 2022-11-09)\n- [bug 1649236] Separator in Library is invisible/not visible after landing patch from bug #1642239 (Bookmarks & History, S4, 2020-06-29)\n- [bug 1763910] Main menu items can be cut off, if the localized \"Zoom\" text is long-ish and when the"
+    },
+    {
+      "qid": "q097",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : 2] browser/components/tabbrowser/test/browser/dragdrop/browser_stale_drag_session.js | tracking bug ?",
+      "gold": "2062496",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1979066] Intermittent browser/components/tabbrowser/test/browser/tabs/browser_tab_groups_telemetry.js | single tracking bug (Tabbed Browser, S4, 2025-07-24)\n- [bug 2023682] Intermittent browser/components/tabbrowser/test/browser/tabs/browser_multiselect_tabs_move_to_another_window_drag.js | single tracking bug (Tabbed Browser, S4, 2026-03-16)\n- [bug 2062496] Perma [tier 2] browser/components/tabbrowser/test/browser/dragdrop/browser_stale_drag_session.js | singl"
+    },
+    {
+      "qid": "q098",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : enable use of 2h2020. Est-ce un bug connu ?",
+      "gold": "1675551",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1675551] Enable use of 2h2020 bookmarks pref for experiments (Bookmarks & History, S3, 2020-11-05)\n- [bug 1682553] browser.toolbars.bookmarks.2h2020 value increases every time a bookmark changes places in toolbar (Bookmarks & History, S3, 2020-12-15)\n- [bug 1680274] Import bookmarks button is missing when starting with Firefox with browser.toolbars.bookmarks.2h2020 set to false and manually changing it to true (Bookmarks & History, N/A, 2020-12-02)\n- [bug 16755"
+    },
+    {
+      "qid": "q099",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : browser/base/content/test/about/browser_bug633691.js | uncaught exception test bound testtrue at chrome://mochitests/content/browser/browser/base/content/test/about/browser_bug633691.js:63 - typeerror:. Est-ce un bug connu ?",
+      "gold": "2007627",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2007627] Intermittent browser/base/content/test/about/browser_bug633691.js | Uncaught exception in test bound testTrue - at chrome://mochitests/content/browser/browser/base/content/test/about/browser_bug633691.js:63 - TypeError: can't access property \"wrappedJS (Tabbed Browser, N/A, 2025-12-24)\n- [bug 1775603] Intermittent browser/base/content/test/about/browser_aboutNewTab_bookmarksToolbarEmpty.js | single tracking bug (Toolbars and Customization, S4, 2022-06-"
+    },
+    {
+      "qid": "q100",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: index for accel+down engine can get out",
+      "gold": "2087572",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2087572] Index for next accel+down search engine can get out of sync (Address Bar, S3, 2026-10-30)\n- [bug 2087567] Stale suggestions when switching search engine with accel+down on an empty query (Address Bar, S4, 2026-10-30)\n- [bug 1759578] BMB_viewBookmarksSidebar is missing \"key\" attribute so lacks accel text (Bookmarks & History, S4, 2022-03-14)\n- [bug 2087559] Switching search engines using accel+down is delayed by UrlbarEventBufferer (Address Bar, S4, 202"
+    },
+    {
+      "qid": "q101",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : [nova] around accessed web and full screen. Est-ce un bug connu ?",
+      "gold": "2067372",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2067372] [Nova] Borders around accessed web page and devtools panel disappear in full screen mode (Tabbed Browser, S3, 2026-08-28)\n- [bug 2023779] \"Recently Closed Tabs\" menu items display \"undefined\" in the tooltip (Session Restore, N/A, 2026-03-17)\n- [bug 1717424] Loading a non-http page (e.g. about: page) after a normal web page still updates the interaction for the web page (Bookmarks & History, S4, 2021-06-21)\n- [bug 2058900] [Nova] Toolbars not entirely h"
+    },
+    {
+      "qid": "q102",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: perma browser/components/urlbar/tests/browser-results/browser_result_menu.js | single",
+      "gold": "2090808",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2090808] Perma browser/components/urlbar/tests/browser-results/browser_result_menu.js | single tracking bug (Address Bar, S4, 2026-11-08)\n- [bug 2057486] Perma browser/components/urlbar/tests/browser-results/browser_acknowledgeFeedbackAndDismissal.js | acknowledgeDismissal_rowLabel - ::before content should use the row label - \"attr(label)\" == \"\\\"Firefox Sugges - when Gecko 155 merges to Beta on 2026-08-13 (Address Bar, N/A, 2026-07-24)\n- [bug 2029541] Intermit"
+    },
+    {
+      "qid": "q103",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : out when nova is enabled. Est-ce un bug connu ?",
+      "gold": "2055033",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2058027] browser_panel_keyboard_navigation.js fails when browser.nova.enabled is true (Toolbars and Customization, S4, 2026-07-27)\n- [bug 2055888] Nova-only test failure in browser_drag_to_pin.js and browser_sidebar_pinned_tabs.js (Sidebar, S4, 2026-07-17)\n- [bug 2054783] browser_subdialogs.js times out when Nova is enabled (Settings UI, N/A, 2026-07-14)\n- [bug 2057869] browser_searchModeSwitcher_basic.js fails on Linux 22.04 when browser.nova.enabled is true ("
+    },
+    {
+      "qid": "q104",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: button clipped for non-pinned vertical tab in collapsed",
+      "gold": "2069869",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2069869] [Nova] Close button outline clipped for first non-pinned vertical tab in collapsed state (Tabbed Browser, S3, 2026-09-07)\n- [bug 2084244] Pinned vertical tabs have become oval-shaped instead of circular in collapsed state with compact density (Sidebar, S3, 2026-10-20)\n- [bug 2049659] Focus indicator for the bottom buttons in the sidebar with vertical tabs is enabled is clipped (Sidebar, S4, 2026-06-23)\n- [bug 2084248] Vertical tabs close button top edg"
+    },
+    {
+      "qid": "q105",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: securirty privacy settings linkbox goes to the wrong",
+      "gold": "2037992",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2037992] Securirty Privacy settings card linkbox goes to the wrong place (Settings UI, S3, 2026-05-07)\n- [bug 2010501] DNS drop down under privacy and security is broken after 147 (Settings UI, N/A, 2026-01-15)\n- [bug 2033843] Broken privacy settings with snap package due to failure to load AppUpdater module (Settings UI, S2, 2026-04-21)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug"
+    },
+    {
+      "qid": "q106",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : not be visible before the session potential pinned tabs) has been ?",
+      "gold": "1980611",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1980611] Promo card should not be visible before the session (with potential pinned tabs) has been restored (Sidebar, S4, 2025-08-01)\n- [bug 1973335] Can't reorder pinned tabs anymore (Tabbed Browser, S2, 2025-06-21)\n- [bug 2063518] pinned tabs no longer visible (Sidebar, N/A, 2026-08-14)\n- [bug 1972332] Pinned tabs aren't added to the pinned tabs container when dragged to a new window (Sidebar, S3, 2025-06-16)\n- [bug 1978887] Unable to scroll overflowing pinne"
+    },
+    {
+      "qid": "q107",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: tab widths expand dragging dropping a tab bar",
+      "gold": "1982214",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1982214] Tab widths expand when dragging and dropping a tab (Tab Bar overflowing) (Tabbed Browser, S3, 2025-08-10)\n- [bug 1972320] Trying to create a tab group by dragging and dropping on top of the Pinned section will break the UI (Tabbed Browser, S2, 2025-06-16)\n- [bug 1816447] [macOS] Dragging and dropping a website over another in bookmark sidebar will change their places but open one of them as well (Bookmarks & History, S3, 2023-02-13)\n- [bug 2038148] Inc"
+    },
+    {
+      "qid": "q108",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : occasionally huge gap in ?",
+      "gold": "1982570",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1982570] occasionally huge gap in tabbar (Tabbed Browser, S3, 2025-08-12)\n- [bug 2071083] [Nova] Tighten up spacing between sidebar options in Settings panel (Sidebar, S3, 2026-09-10)\n- [bug 1818282] huge icon in Firefox Account menu (Toolbars and Customization, N/A, 2023-02-22)\n- [bug 2060441] [Nova] Gap between sidebar and sidebar panel in compact mode (Sidebar, S4, 2026-08-04)\n- [bug 2027100] Fix too-large gap between navbar and main pane (Settings UI, S3, 2"
+    },
+    {
+      "qid": "q109",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: high frequency | single tracking",
+      "gold": "1981199",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1775674] Intermittent browser/components/customizableui/test/browser_976792_insertNodeInWindow.js | single tracking bug (Toolbars and Customization, N/A, 2022-06-22)\n- [bug 1775671] Intermittent browser/components/customizableui/test/browser_947914_button_zoomReset.js | single tracking bug (Toolbars and Customization, N/A, 2022-06-22)\n- [bug 1781880] Intermittent browser/components/customizableui/test/browser_984455_bookmarks_items_reparenting.js | single track"
+    },
+    {
+      "qid": "q110",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : maintain mode for current and to about:config ?",
+      "gold": "1703254",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1703254] Maintain compact mode for current users and move to about:config preference (Toolbars and Customization, N/A, 2021-04-06)\n- [bug 1972251] [Vertical tabs] Dragged tab is mispositioned when menubar is visible (Sidebar, S3, 2025-06-16)\n- [bug 1751014] Focus indicator is not shown when the downloads panel is opened (Downloads Panel, S3, 2022-01-19)\n- [bug 1701843] Can't open bookmarks toolbar context menu if about:config context menu was opened first (Book"
+    },
+    {
+      "qid": "q111",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : redesign: doh error change dns should dns over. Est-ce un bug connu ?",
+      "gold": "2015152",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2015152] settings redesign: DoH error page Change DNS settings button should focus on DNS over HTTPS section (Settings UI, S3, 2026-02-06)\n- [bug 2015150] setting redesign: doh and trr keywords should reveal DNS over HTTPS section (Settings UI, S3, 2026-02-06)\n- [bug 2010501] DNS drop down under privacy and security is broken after 147 (Settings UI, N/A, 2026-01-15)\n- [bug 2018477] Inconsistent punctuation at the end of descriptions for DoH settings (Settings U"
+    },
+    {
+      "qid": "q112",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : protection is for private. Est-ce un bug connu ?",
+      "gold": "2049331",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2049331] Tracking Protection is not deactivated for private window. (Settings UI, S2, 2026-06-22)\n- [bug 1966594] Cannot close private tab after continue a download (Tabbed Browser, S3, 2025-05-15)\n- [bug 1732366] When closing last tab while having another private window, it is restored (Session Restore, N/A, 2021-09-23)\n- [bug 1949544] Saved groups appear in tab overflow menu in private windows (Session Restore, S3, 2025-02-20)\n- [bug 1917595] Tabs separator n"
+    },
+    {
+      "qid": "q113",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : dragging multiselected tabs is ?",
+      "gold": "1982933",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1982933] Dragging multiselected tabs is broken in horizontal mode when moving selected tabs together (Tabbed Browser, S2, 2025-08-13)\n- [bug 1970731] Almost perma browser/components/tabbrowser/test/browser/tabs/browser_multiselect_tabs_close_using_shortcuts.js | single tracking bug (Tabbed Browser, S4, 2025-06-05)\n- [bug 2067122] Intermittent browser/components/tabbrowser/test/browser/tabs/browser_multiselect_tabs_close.js | single tracking bug (Tabbed Browser,"
+    },
+    {
+      "qid": "q114",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : high frequency | be -. Est-ce un bug connu ?",
+      "gold": "1679194",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1981199] High frequency browser/components/places/tests/browser/browser_bookmark_context_menu_contents.js | single tracking bug (Bookmarks & History, S4, 2025-08-05)\n- [bug 2030764] High frequency browser/components/sidebar/tests/browser/browser_bookmarks_keyboard_navigation.js | single tracking bug (Sidebar, S4, 2026-04-09)\n- [bug 1832748] High frequency browser/components/customizableui/test/browser_customization_context_menus.js | Test timed out - (Toolbars "
+    },
+    {
+      "qid": "q115",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : overhaul downloadsindicatordatactor it resets its state (on its own) downloads in the have been removed ?",
+      "gold": "1749784",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1749784] Overhaul DownloadsIndicatorDataCtor so it resets its attention state (on its own) when all downloads in the view have been removed (Downloads Panel, S3, 2022-01-12)\n- [bug 2055929] DNS over HTTP setting invalid custom URL sometimes resets input box and switching back from custom glitches (Settings UI, S3, 2026-07-17)\n- [bug 1751014] Focus indicator is not shown when the downloads panel is opened (Downloads Panel, S3, 2022-01-19)\n- [bug 1773865] Ctrl+0 "
+    },
+    {
+      "qid": "q116",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: properties/edit doesn't show for anymore",
+      "gold": "1682488",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1682488] bookmark properties/edit bookmark dialog doesn't show title for pop-up/popup anymore but should (Bookmarks & History, N/A, 2020-12-15)\n- [bug 2033862] \"New\" badge doesn't show anymore on new built-in engines in the search mode switcher (Address Bar, N/A, 2026-04-21)\n- [bug 1973335] Can't reorder pinned tabs anymore (Tabbed Browser, S2, 2025-06-21)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3,"
+    },
+    {
+      "qid": "q117",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : test-unexpected-fail | browser/components/sessionstore/test/browser_newtab_usertypedvalue.js | timed out when merges on ?",
+      "gold": "1761618",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1761618] Perma TEST-UNEXPECTED-FAIL | browser/components/sessionstore/test/browser_newtab_userTypedValue.js | Test timed out when Gecko 100 merges to Beta on 2022-04-04 (Session Restore, N/A, 2022-03-26)\n- [bug 1954300] Intermittent browser/components/sessionstore/test/browser_tab_groups_restore_closed_many_tabs.js | single tracking bug (Session Restore, S4, 2025-03-15)\n- [bug 1703556] Fix browser/components/sessionstore/test/browser_windowStateContainer.js for"
+    },
+    {
+      "qid": "q118",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : searching for 1 row not the results ?",
+      "gold": "2002276",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2002276] Searching for \"1 row\" in Settings redesign will not highlight the results (Settings UI, S3, 2025-11-25)\n- [bug 1606731] Searching for a page in the address bar or history sidebar should ignore diacritics (Bookmarks & History, S3, 2020-01-02)\n- [bug 1751014] Focus indicator is not shown when the downloads panel is opened (Downloads Panel, S3, 2022-01-19)\n- [bug 1982206] Syncing a bookmark removal doesn't always remove tags, causing the bookmark to persi"
+    },
+    {
+      "qid": "q119",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : closing tab while another private it is restored ?",
+      "gold": "1732366",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1732366] When closing last tab while having another private window, it is restored (Session Restore, N/A, 2021-09-23)\n- [bug 2036958] After closing a tab, Firefox should always switch to an open adjacent tab when possible (Tabbed Browser, S3, 2026-05-04)\n- [bug 1970991] Closing a tab during audio playback results in a stuttering animation (Tabbed Browser, S3, 2025-06-07)\n- [bug 1994879] Tooltip jumps upwards when closing tab (Tabbed Browser, S3, 2025-10-16)\n- ["
+    },
+    {
+      "qid": "q120",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: with toolbar: only show on new tab, a cause the viewport-height to (and jank) all background tabs**",
+      "gold": "1705215",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1705215] With \"Bookmarks toolbar: only show on new tab\", tab-switches to/from a new-tab cause the viewport-height to change (and cause layout/paint jank) **in all background tabs** (Toolbars and Customization, S2, 2021-04-14)\n- [bug 1674199] Don't show the bookmarks toolbar when New Tab page is disabled (Toolbars and Customization, S3, 2020-10-29)\n- [bug 1673402] Don't show the bookmarks toolbar on the New Tab page if the toolbar will appear empty (Toolbars and"
+    },
+    {
+      "qid": "q121",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: empty sidebar name is opening",
+      "gold": "1964361",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug 2080882] Pinned tabs flicker when opening / closing sidebar panels (Sidebar, N/A, 2026-10-12)\n- [bug 1995511] Sidebar settings cog is now displayed alongside the tools in horizontal tabs instead of being anchored at the bottom (Sidebar, S4, 2025-10-21)\n- [bug 2066739] [Nova] Opening/switching sidebar in compact mode makes sidebar title move upw"
+    },
+    {
+      "qid": "q122",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : setting string behavior_reject_tracker slightly. Est-ce un bug connu ?",
+      "gold": "2043029",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2043029] Setting string BEHAVIOR_REJECT_TRACKER slightly wrong (Settings UI, S3, 2026-05-27)\n- [bug 2018476] History settings should not reuse old string for \"Remember History\" (Settings UI, S3, 2026-02-22)\n- [bug 2036014] `What should Firefox do with other files?` string is not highlighted when searched (Settings UI, S3, 2026-04-30)\n- [bug 1815759] The \"download details\" string in the downloads sub-panel should be sentence cased (Downloads Panel, N/A, 2023-02-"
+    },
+    {
+      "qid": "q123",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: tab disabled menu only on tab flashes link with",
+      "gold": "1675147",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1675143] New Tab Disabled - Bookmarks Menu Only on New Tab flashes when opening external links (Toolbars and Customization, S3, 2020-11-03)\n- [bug 1675147] New Tab disabled - Bookmarks Menu Only on New Tab flashes when opening a link with target=\"_blank\" (Toolbars and Customization, S3, 2020-11-03)\n- [bug 1675145] New Tab disabled - Bookmarks Menu Only on New Tab flashes when opening all book marks in a folder in new tabs (Toolbars and Customization, S3, 2020-1"
+    },
+    {
+      "qid": "q124",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : folder icons late the folder. Est-ce un bug connu ?",
+      "gold": "1702999",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1702999] Folder icons appear late in the Bookmarks Panel folder selector (Bookmarks & History, N/A, 2021-04-05)\n- [bug 2071281] small or missing bookmark folders icons if label long in bookmarks sidebar (Sidebar, N/A, 2026-09-11)\n- [bug 2040087] When I drag a link onto a collapsed folder, the folder doesn't expand even after a while (Sidebar, S3, 2026-05-16)\n- [bug 2047966] Cannot drag bookmarks into folder shortcuts (Sidebar, S3, 2026-06-16)\n- [bug 2047956] Fo"
+    },
+    {
+      "qid": "q125",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: searching page in the history",
+      "gold": "1606731",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1606731] Searching for a page in the address bar or history sidebar should ignore diacritics (Bookmarks & History, S3, 2020-01-02)\n- [bug 2085952] Extensions can set itself as the sidebar header from other panels (Sidebar, S3, 2026-10-26)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug 2045238] Searching for the `search` string will show the results with the page scrolled down if the "
+    },
+    {
+      "qid": "q126",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: update-application-auto should have not in settings",
+      "gold": "2038729",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2038729] update-application-auto should have not been reused in settings redesign (Settings UI, N/A, 2026-05-11)\n- [bug 2058358] Auto PIP checkbox does not have a label (Settings UI, N/A, 2026-07-28)\n- [bug 2016820] rows without possible action in new application settings design (Settings UI, S3, 2026-02-13)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug 2052711] Sidebars like bookma"
+    },
+    {
+      "qid": "q127",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: string length is too panel and download speed almost truncated e.g. and potentially locales)",
+      "gold": "1725837",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1725837] string length is too short in download panel and download speed is almost always truncated (in e.g. French and potentially other locales) (Downloads Panel, S2, 2021-08-15)\n- [bug 1815759] The \"download details\" string in the downloads sub-panel should be sentence cased (Downloads Panel, N/A, 2023-02-08)\n- [bug 1740840] \"Always Open Similar Files\" availability is intermittent (Downloads Panel, S2, 2021-11-12)\n- [bug 1708278] \"unsafe\" downloads that user"
+    },
+    {
+      "qid": "q128",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : intermittent browser/components/urlbar/tests/browser/browser_suppressfocusborder.js | single. Est-ce un bug connu ?",
+      "gold": "2033187",
+      "correct": false,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2029541] Intermittent browser/components/places/tests/browser/browser_bookmark_context_menu_contents.js | single tracking bug (Bookmarks & History, S4, 2026-04-06)\n- [bug 2033187] Intermittent browser/components/urlbar/tests/browser/browser_suppressFocusBorder.js | single tracking bug (Address Bar, S4, 2026-04-18)\n- [bug 1775671] Intermittent browser/components/customizableui/test/browser_947914_button_zoomReset.js | single tracking bug (Toolbars and Customizat"
+    },
+    {
+      "qid": "q129",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : intermittent browser/components/places/tests/browser/browser_bookmark_change_location.js | test ?",
+      "gold": "1702806",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1702806] Intermittent browser/components/places/tests/browser/browser_bookmark_change_location.js | Test timed out - (Bookmarks & History, S4, 2021-04-02)\n- [bug 2029541] Intermittent browser/components/places/tests/browser/browser_bookmark_context_menu_contents.js | single tracking bug (Bookmarks & History, S4, 2026-04-06)\n- [bug 1900725] Intermittent browser/components/places/tests/browser/browser_library_bookmark_clear_visits.js | single tracking bug (Bookma"
+    },
+    {
+      "qid": "q130",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: tab group can created by moving a tab itself",
+      "gold": "1972512",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1972512] A tab group can be created by moving a single tab into itself (Tabbed Browser, S3, 2025-06-17)\n- [bug 1980617] \"Switch to tab/group\" no longer scrolls tab strip to show active tab when it belongs to a tab group (Tabbed Browser, S2, 2025-08-01)\n- [bug 2067355] Tab group with active tab not scrolled into view when selected (Tabbed Browser, S3, 2026-08-28)\n- [bug 2003021] Opening new tabs from collapsed tab group adds them to the end (Tabbed Browser, S3, "
+    },
+    {
+      "qid": "q131",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : unified blends with the bar when using light theme. Est-ce un bug connu ?",
+      "gold": "2045988",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2045988] Unified Search button blends with the address bar when using Light theme with Nova enabled (Address Bar, S4, 2026-06-09)\n- [bug 2018276] Tab note background colour is incorrect for default light theme (Tabbed Browser, S3, 2026-02-20)\n- [bug 2078264] [Nova] Search switcher background color no longer has contrast with Light theme (Address Bar, S4, 2026-10-05)\n- [bug 2076191] [Ubuntu] Quick Actions background button is missing in Light Theme (Address Bar,"
+    },
+    {
+      "qid": "q132",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: after re-open the same single of the virtual they previously occupied.",
+      "gold": "1642310",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1642310] Mac OS: After restart, Firefox windows re-open in the same single virtual desktop instead of the virtual desktops they previously occupied. (Session Restore, N/A, 2020-06-01)\n- [bug 1828998] SessionStoreChangeListener::HandleEvent could be a bit less virtual-call heavy (Session Restore, S3, 2023-04-19)\n- [bug 1628749] Disable workspaceID fetching and moving of window on i3 and BSPWM Window Managers. (Session Restore, S3, 2020-04-09)\n- [bug 2086594] Non"
+    },
+    {
+      "qid": "q133",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: update the text on windows",
+      "gold": "1685387",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1685387] Update the text on about:restartrequired to account for private windows (Session Restore, S3, 2021-01-06)\n- [bug 2086594] Non-permanent hang on macOS due to excessive amount of bookmarks (Bookmarks & History, S3, 2026-10-28)\n- [bug 2033776] P&S Section: Update Nightly button is too close to the preceding text (Settings UI, S4, 2026-04-21)\n- [bug 2045914] \"Restart to Update Nightly\" should not be capitalized (Settings UI, S3, 2026-06-08)\n- [bug 1940231]"
+    },
+    {
+      "qid": "q134",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : | test_menu_close_items_with_vertical_tabs tab names tab - got 2 tabs, expected close ?",
+      "gold": "2090437",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2090437] Intermittent browser/base/content/test/browser-menubar/browser_file_close_tabs.js | test_menu_close_items_with_vertical_tabs - Close Tab names the tab - Got \"Close 2 Tabs\", expected \"Close Tab\" (Tabbed Browser, S4, 2026-11-07)\n- [bug 2066086] Selecting 'Hide tabs and sidebar' and closing the menu causes the collapsed sidebar to show (Sidebar, S3, 2026-08-24)\n- [bug 1944328] \"Reopen All Tabs\" should support closed tab groups from closed windows (Session"
+    },
+    {
+      "qid": "q135",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : checkbox is with theme inside customize. Est-ce un bug connu ?",
+      "gold": "1761238",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1761238] Title bar checkbox is barely visible with Alpenglow theme inside Customize menu (Toolbars and Customization, S4, 2022-03-24)\n- [bug 1608106] [macOS] Disabled drag space label (ie when title bar is enabled) inside Customize page is barely visible with dark OS theme (Toolbars and Customization, S3, 2020-01-09)\n- [bug 1728063] [win7] Zoom percentage is blurred inside customize mode with High Contrast active (Toolbars and Customization, S4, 2021-08-30)\n- ["
+    },
+    {
+      "qid": "q136",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: unified search via alt+down",
+      "gold": "2045993",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 2045993] Unified Search button arrow disappears when navigating via Alt+Down arrow with Nova (Address Bar, S3, 2026-06-09)\n- [bug 2032973] Typing something in the urlbar and clicking an engine in the unified search button popup records a urlbar abandonment event (Address Bar, N/A, 2026-04-17)\n- [bug 2045988] Unified Search button blends with the address bar when using Light theme with Nova enabled (Address Bar, S4, 2026-06-09)\n- [bug 2036030] Unified search but"
+    },
+    {
+      "qid": "q137",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Find the bug report about: forgets that began as new windows",
+      "gold": "1975807",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1975807] Firefox forgets new tabs that began as new windows (Session Restore, S3, 2025-07-05)\n- [bug 1667237] Bookmarks toolbar flickers on opening new windows (Bookmarks & History, S4, 2020-09-24)\n- [bug 2043714] DoH custom select UI forgets that it is in custom mode on reload (Settings UI, S3, 2026-05-29)\n- [bug 2075787] Homepage settings' \"New windows\" drop-down menu is missing the \"Custom URLs\" string (Settings UI, S3, 2026-09-26)\n- [bug 1678951] When launc"
+    },
+    {
+      "qid": "q138",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : favicon tabs not sometimes shown ?",
+      "gold": "1724157",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1724157] favicon of not tabs not loaded yet sometimes not shown (Session Restore, N/A, 2021-08-05)\n- [bug 1970015] Vertical tab bar disappears when sidebar tool button is removed from toolbar. And Horizontal tabs are also not shown. i.e., tabs are completely gone (Sidebar, S3, 2025-06-03)\n- [bug 1765311] Bookmark favicon not displayed for urls having a root favicon behind a port (Bookmarks & History, S4, 2022-04-19)\n- [bug 2026252] Container tabs are shown inco"
+    },
+    {
+      "qid": "q139",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Je rencontre ce problème : convert sessionstorefunctions.jsm to sys.mjs module. Est-ce un bug connu ?",
+      "gold": "1804512",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1804512] Convert toolkit SessionStoreFunctions.jsm to sys.mjs ESM module (Session Restore, N/A, 2022-12-07)\n- [bug 1803158] Convert session restore JSMs to esm (Session Restore, S3, 2022-11-29)\n- [bug 1739145] Create the DownloadSpamProtection module lazily (Downloads Panel, S3, 2021-11-03)\n- [bug 2019910] SessionStoreTestUtils.sys.mjs leaks test scope references, causing window leak in browser_forget_closed_tab_window_byId.js (Session Restore, N/A, 2026-02-27)"
+    },
+    {
+      "qid": "q140",
+      "type": "retrieval",
+      "scoring": "first_bug",
+      "question": "Y a-t-il un rapport sur : smart tab checkbox is ?",
+      "gold": "1968030",
+      "correct": true,
+      "route": "search",
+      "answer": "Rapports les plus proches :\n- [bug 1968030] Smart tab checkbox is not correct component (Tabbed Browser, S3, 2025-05-22)\n- [bug 2002171] Fix Smart Tab Grouping Checkbox Suggestions in Nightly (Tabbed Browser, S3, 2025-11-25)\n- [bug 1967501] Cannot open tab group context menu (once) when smart tab groups is disabled (Tabbed Browser, S3, 2025-05-20)\n- [bug 2048201] In smart windows the inline end padding/margin on the toolbar is too small (Toolbars and Customization, S2, 2026-06-17)\n- [bug 1761926"
+    }
+  ]
+}
